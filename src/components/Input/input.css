@@ -1,0 +1,16 @@
+.Label {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    margin-bottom: 0.5rem;
+}
+
+.Label input {
+    width: 100%;
+}
+
+.Label .error{
+    font-size: 12px;
+    font-style: italic;
+    color: rgb(175, 43, 43);
+}
